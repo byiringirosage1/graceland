@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>http://localhost/graceland/public/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>http://localhost/graceland/public/about</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>http://localhost/graceland/public/destinations</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>http://localhost/graceland/public/packages</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>http://localhost/graceland/public/safaris</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>http://localhost/graceland/public/experiences</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>http://localhost/graceland/public/accommodation</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>http://localhost/graceland/public/blog</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>http://localhost/graceland/public/gallery</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>http://localhost/graceland/public/contact</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>http://localhost/graceland/public/faq</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>http://localhost/graceland/public/ai-planner</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>http://localhost/graceland/public/destinations/volcanoes-national-park</loc><priority>0.8</priority></url>
+  <url><loc>http://localhost/graceland/public/destinations/akagera-national-park</loc><priority>0.8</priority></url>
+  <url><loc>http://localhost/graceland/public/destinations/nyungwe-forest</loc><priority>0.8</priority></url>
+  <url><loc>http://localhost/graceland/public/destinations/lake-kivu</loc><priority>0.8</priority></url>
+  <url><loc>http://localhost/graceland/public/destinations/kigali</loc><priority>0.8</priority></url>
+  <url><loc>http://localhost/graceland/public/packages/mountain-gorilla-trekking</loc><priority>0.9</priority></url>
+  <url><loc>http://localhost/graceland/public/packages/akagera-big-five-safari</loc><priority>0.9</priority></url>
+  <url><loc>http://localhost/graceland/public/packages/nyungwe-chimpanzee-canopy</loc><priority>0.8</priority></url>
+  <url><loc>http://localhost/graceland/public/packages/lake-kivu-weekend</loc><priority>0.8</priority></url>
+  <url><loc>http://localhost/graceland/public/packages/kigali-city-cultural-tour</loc><priority>0.7</priority></url>
+</urlset>

@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /api/
+Disallow: /storage/
+
+Sitemap: http://localhost/graceland/public/sitemap.xml
